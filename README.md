@@ -1,13 +1,12 @@
 shavl
 
-**building systems from bare metal**  
-kernel development • x86-64 internals • osdev | linux internals • security research • reverse engineering | Vulnerability research
+Full-Spectrum Offensive Security Researcher & Operator.
 
 [**Read my technical portfolio**](https://s-havl.github.io/portfolio/)
 
 ```console
 I started with Luau scripting and evolved into
-bare-metal systems, OSDev and Vulnerability Research.
+bare-metal systems, OSDev and Offensive Security.
 ```
 
 <img src="https://skillicons.dev/icons?i=c,cpp,java,python,bash,robloxstudio,linux,vim,git,github"/>
