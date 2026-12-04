@@ -2,7 +2,7 @@ shavl
 
 Full-Spectrum Offensive Security Researcher & Operator.
 
-[**Read my technical portfolio**](https://s-havl.github.io/portfolio/)
+[**Portfolio**](https://s-havl.github.io/portfolio/)
 
 ```console
 I started with Luau scripting and evolved into
