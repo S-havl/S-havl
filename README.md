@@ -1,6 +1,6 @@
 shavl
 
-Broad-Spectrum Offensive Security Researcher & Operator.
+Broad-Spectrum Offensive Security Researcher & Read Team Operator.
 
 [**Portfolio**](https://s-havl.github.io/portfolio/)
 
